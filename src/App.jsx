@@ -1,4 +1,7 @@
 import React, { useState } from 'react'
+import Todo from "./Todo.jsx"
+import FormSubmission from "./FormSubmission.jsx"
+import Debouncing from "./Debouncing.jsx"
 
 export default function App() {
   const students = [
@@ -31,6 +34,11 @@ export default function App() {
           </li>
         ))}
       </li>
+
+      <Todo />
+      <FormSubmission />
+      <Debouncing />
+
     </div>
   )
 }
